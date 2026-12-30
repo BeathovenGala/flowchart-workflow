@@ -1,5 +1,7 @@
 # flowchart-workflow
 
+[![skills.sh](https://skills.sh/b/BeathovenGala/flowchart-workflow)](https://skills.sh/BeathovenGala/flowchart-workflow)
+
 A portable agent skill for designing architecture, request lifecycle, state machine and system diagrams.
 
 It covers the rules that make a diagram readable:
